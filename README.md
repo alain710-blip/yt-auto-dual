@@ -13,7 +13,7 @@ YT Auto Dual F & S is an Android app for a smoother, more convenient YouTube exp
 
 ## Download the Trial APK
 
-Download the trial APK file in this repository: YT_Auto_Dual_F_S_Trial3D_Installer_v2_1.2.1.245_yt_auto_dual.apk
+Download the trial APK file in this repository: YT_Auto_Dual_F_S_Trial3D_Installer_v2_1.2.1.265_yt_auto_dual.apk
 
 ## More Information
 
